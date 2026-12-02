@@ -99,12 +99,6 @@ Then it:
 - There is no proxy fallback by design: a challenge is a stop signal.
 - Positions reflect visible organic results, not absolute SERP slots: AI Overview and ads are excluded, while app packs and site links may occupy their own blocks.
 
-## Relation to DataForSEO
-
-DataForSEO has been affected by "poisoned SERPs": pages where organic results are replaced with unrelated ones. Their `resolve_poisoned_results: true` option verifies the first page against Google's Web view and repairs organic items, but it returns a Web hybrid — no app pack, no site links, different ordering.
-
-This skill shows the regular SERP a user sees in the city, so it is useful as an independent check of "what is actually in the SERP", not just "what the parser returned".
-
 ## Install as an agent skill
 
 Copy or symlink the directory where your agent looks for skills:
