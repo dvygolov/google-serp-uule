@@ -1,0 +1,25 @@
+# Local browser profiles, cookies and debug artifacts
+profiles/
+*.state.json
+state.json
+.playwright/
+.playwright-cli/
+debug/
+*.html
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Env
+.env

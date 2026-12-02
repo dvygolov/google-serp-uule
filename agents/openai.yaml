@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google SERP UULE"
+  short_description: "Позиции в Google по городу/стране без прокси и платных SERP API"
+  default_prompt: "Используй $google-serp-uule, чтобы проверить позиции сайта в Google для выбранного города или страны."
